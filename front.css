@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 35rem;
+    height: 20rem;
+    display: inline;
+    border-radius: 2rem;
+    
+}
+.headTitle{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    width: 100vw;
+    height: 5rem;
+    padding: 0 .5rem;
+    color: white;
+    
+}
+.wrapper{
+    display: flex;
+    padding: 2rem 1rem;
+    flex-direction: row;
+}
+.logo{
+    /* background-color: #c9188e ; */
+    color: #ff7200;
+    padding: .5rem;
+    border-radius: .5rem;
+    font-size: 2.5rem;
+    text-decoration: none;
+    font-weight: 700;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.navOptions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.navOptions a{
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    
+}
+.navOptions a:hover{
+color: blue;
+}
+.btn{
+    background: blue;
+    color: #fff;
+    border: 2.5px solid blue;
+    box-shadow: 0 0 10px blue;
+    border-radius: 4rem;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 2rem;
+}
+.btn:hover{
+    /* background-color: #03dd20e5; */
+    background-color: transparent;
+}
+.heroSection{
+    background-color: rgb(5, 5, 5);
+    color: #fff;
+    width: 100vw;
+    height: fit-content;
+}
+.heroContainer{
+    display: flex;
+    justify-content: center;
+    padding: 4rem;
+    flex-direction: row;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.name{
+    color: purple;
+    padding: 1rem;
+}
+h1{
+    color: purple;
+    padding: .2rem;
+    font-size: 3rem;
+}
+/* .head1{
+    background: radial-gradient(white,purple,pink);
+    background-clip: inherit;
+}*/
+.head2{ 
+    font-size: 2rem;
+    font-weight: bolder;
+    font-stretch:wider;
+    color: #ff7200;
+}
+.head3{
+    color: #ff7200;
+}
+.bio{
+    padding: 1rem;
+    font-family: Arial, Helvetica, ;
+}
+.button{
+    display: inline-block;
+    border: 3px solid blue;
+    border-radius: .5rem;
+    box-shadow: 0 0 10px blue;
+    padding:  .7rem;
+    margin: -2rem 1rem;
+    background: #800080;
+    color: #fff;
+    text-decoration: none;
+}
+.cardContainer{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 4rem;
+    padding: 4rem;
+}
+.card1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #800080;
+    font-size: 3rem;
+}
+.headTask{
+    background-color: lightslategray;
+    background-image: linear-gradient(to bottom,rgb(53, 15, 219),rgb(18, 180, 230),red);
+    width: 6cm;
+    height: 4cm;
+    border-radius: 2rem;
+    padding: 2rem;
+}
+.icons{
+    color: #fff;
+}
